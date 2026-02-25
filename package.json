@@ -1,0 +1,13 @@
+{
+  "name": "flow-planner",
+  "version": "1.0.0",
+  "description": "Flow Planner desktop app",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --check main.js && node --check renderer/app.js"
+  },
+  "devDependencies": {
+    "electron": "^31.0.2"
+  }
+}
