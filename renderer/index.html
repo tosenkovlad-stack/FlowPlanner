@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flow Planner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="auth-screen" class="auth-screen">
+      <div class="auth-card">
+        <h1>Flow Planner</h1>
+        <p>Регистрация / авторизация</p>
+        <form id="auth-form">
+          <input id="auth-email" type="email" placeholder="Email" required />
+          <input id="auth-password" type="password" placeholder="Пароль" required />
+          <button type="submit">Войти / Зарегистрироваться</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="app" class="app hidden">
+      <aside class="sidebar">
+        <div class="brand">Flow Planner</div>
+        <nav>
+          <button data-view="calendar" class="nav-btn active">📅 Calendar</button>
+          <button data-view="today" class="nav-btn">☀️ Today</button>
+          <button data-view="tasks" class="nav-btn">✅ All Tasks</button>
+          <button data-view="weekly" class="nav-btn">🗓️ Weekly Schedule</button>
+          <button data-view="settings" class="nav-btn">⚙️ Settings</button>
+        </nav>
+        <div class="sidebar-footer">
+          <div id="user-email"></div>
+          <button id="logout" class="ghost">Log out</button>
+        </div>
+      </aside>
+
+      <main class="content">
+        <section id="view-calendar" class="view"></section>
+        <section id="view-today" class="view hidden"></section>
+        <section id="view-tasks" class="view hidden"></section>
+        <section id="view-weekly" class="view hidden"></section>
+        <section id="view-settings" class="view hidden"></section>
+      </main>
+    </div>
+
+    <dialog id="modal" class="modal"></dialog>
+    <script src="app.js"></script>
+  </body>
+</html>
